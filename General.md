@@ -1,5 +1,6 @@
 # General
 This Section contains various customization options to let you adjust the general looks of the NTP
+
 Each element has two colors associated with it. One for light theme (below the sun icon) and the other for the dark theme (below the moon icon).
 The colors are set depending on what theme you are currently using and get switched when you change the theme using the "Switch Theme" button present on the top of the settings modal as well as from the floating button menu.
 ## General Settings Colors
