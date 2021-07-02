@@ -9,9 +9,9 @@ The widgets can be individually turned or on off by using the toggles on the rig
 
 ## Top Margin Spacing
 This section allows you adjust the empty space above the widget. It allows to set spaces between:
-* Widget 1 - The first widget and the url bar
-* Widget 2 - The end of the first widget and top of the second widget
-* Widget 3 - The end of the first widget and top of the second widget
+* **Widget 1 -** The first widget and the URL bar
+* **Widget 2 -** The end of the first widget and top of the second widget
+* **Widget 3 -** The end of the first widget and top of the second widget
 
 ## Background Color
 This property allows you to set the background color of the widget to give them a distinguished look from the wallpaper.
