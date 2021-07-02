@@ -3,12 +3,8 @@ The tiles grid act as speed dials to navigate to your favorite sites quickly wit
  This settings section gives you the options to customize the look of the tiles grid by adjusting the
  various color options available for different elements.
 
- ## Widget Background
-This option allows you to change the background of the widget to your preferential
- color and transparency level.
 ##  Icon/Folder Tile Background
-This is the color that will be displayed as the base of tile and will be
- visible from the transparent parts of the icon and folder tiles.
+This is the color that will be displayed as the base of tile and will be visible from the transparent parts of the icon and folder tiles.
 ##  Icon/Folder Tile Border
 This option allows you to change the color of the border of the icon/folder
  tile.
