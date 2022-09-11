@@ -1,8 +1,14 @@
 # General
 This Section contains various customization options to let you adjust the general looks of the NTP
+<img src="https://user-images.githubusercontent.com/39910418/189532507-2859c50e-966b-47dd-aabd-a4d322253c7c.png" align="left" width="300px"/>
+some text floating around the image
+<br clear="left"/>
 
+A "newline". This text doesn't float anymore, is left-aligned.
+<p>
 Each element has two colors associated with it. One for light theme (below the sun icon) and the other for the dark theme (below the moon icon).
-The colors are set depending on what theme you are currently using and get switched when you change the theme using the "Switch Theme" button present on the top of the settings modal as well as from the floating button menu.
+The colors are set depending on what theme you are currently using and get switched when you change the theme using the "Switch Theme" button present on the top of the settings modal as well as from the floating button menu.</p>
+
 ## General Settings Colors
 
 * **Text -** This property sets color for the text in settings and floating menu
